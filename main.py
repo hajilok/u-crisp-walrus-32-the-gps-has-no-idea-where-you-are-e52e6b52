@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "You are on the fastest route to whichever town appears first, arriving at 7:14 PM."
+LINE = "Your destination has been updated to Unnamed Road. You have arrived six minutes early."
 
 
 def main() -> None:
